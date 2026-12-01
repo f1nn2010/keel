@@ -2,7 +2,7 @@
 
 Keel is a software company with one offer: replace a repeated manual workflow with working software in ten business days, at a fixed price.
 
-- Live site: https://keel.veltor.space
+- Live site: https://f1nn2010.github.io/keel/
 - Operator: Finn
 - Status: trading practice. Not a registered limited company.
 

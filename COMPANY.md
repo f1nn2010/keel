@@ -26,7 +26,7 @@ A late-delivery penalty is not published. Add one only after the operator agrees
 
 1. Decide the legal shape. For Ireland, the realistic options are sole trader or a private company limited by shares (CRO). Until that is done, contracts should name Finn personally.
 2. Replace the brief inbox. The site currently emails `ffff64646464@gmail.com`, which is already on the public GitHub profile. A `briefs@` address on a company domain should replace it in `brief.js`.
-3. Domain. `keel.veltor.space` is the temporary home. A custom domain needs the Veltor Max plan (`veltor domain`).
+3. Domain. The site is on GitHub Pages at https://f1nn2010.github.io/keel/ because the Veltor free plan currently allows 0 hosted sites (`maxSites: 0`), so `veltor deploy` was refused. `veltor-test` is already on the account and was left untouched. Upgrading the Veltor plan is what unlocks a `keel.veltor.space` address. A custom domain needs the Max plan after that.
 4. Invoice path. Half up front needs a way to take €900 or €2,400. Pick one tool and write the payment link into the yes-reply, not into the site, until the first job closes.
 
 ## What the developer will not pretend
